@@ -45,18 +45,9 @@ Client → Controller → Service → Repository → Database
 ## 📂 Project Structure
 
 
-week4-layered/
-├── src/
-│ ├── controllers/ # Presentation Layer
-│ ├── services/ # Business Logic Layer
-│ ├── repositories/ # Data Access Layer
-│ ├── models/ # Data Models
-│ └── middleware/ # Express middleware
-├── database/ # SQLite database file
-├── public/ # Static files
-├── .env
-├── package.json
-└── server.js
+## week4-layered/
+<img width="449" height="281" alt="image" src="https://github.com/user-attachments/assets/3ed0948f-6536-4755-af7e-f4b6a1e50fd2" />
+
 
 
 ---
